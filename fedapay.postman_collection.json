@@ -1,0 +1,44 @@
+{
+  "info": {
+    "_postman_id": "f13499d6-f782-4ca5-aa8d-e85d3b15394b",
+    "name": "fedapay",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "55307884"
+  },
+  "item": [
+    {
+      "name": "{{base_url}}/transactions/fedapay/create",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"amount\": 5000,\r\n  \"description\": \"Paiement de test\",\r\n  \"callback_url\": \"https://votre-site.com/callback\",\r\n  \"customer\": {\r\n    \"firstname\": \"Jean\",\r\n    \"lastname\": \"Doe\",\r\n    \"email\": \"jean.doe@example.com\",\r\n    \"phone_number\": {\r\n      \"number\": \"97000000\",\r\n      \"country\": \"BJ\"\r\n    }\r\n  }\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/transactions/fedapay/create",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "transactions",
+            "fedapay",
+            "create"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
