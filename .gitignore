@@ -23,9 +23,6 @@ dist-ssr
 *.sln
 *.sw?
 
-# Documentation et Postman (trackés mais pas dans le dépôt)
-cahier_de_charge.md
-prompt-charte-graphique-ept.md
-prompt-opencode-ept-backoffice.md
-routedetravail.md
+# Documentation et Postman
+*.md
 *.postman_collection.json
