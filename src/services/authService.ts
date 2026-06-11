@@ -13,9 +13,9 @@ export async function login(email: string, password: string): Promise<LoginRespo
     return res.data
   } catch {
     const mockUser = mockUsers.find(
-      (u) => u.email === "admin@mjept.org"
+      (u) => u.email === email && (u.role === "admin" || u.role === "moderator")
     )
-    if (mockUser && email === "admin@mjept.org" && password === "password123") {
+    if (mockUser && password === "password123") {
       return { user: mockUser, token: "mock-jwt-token" }
     }
     throw new Error("Identifiants invalides")
