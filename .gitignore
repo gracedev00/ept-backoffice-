@@ -25,4 +25,5 @@ dist-ssr
 
 # Documentation et Postman
 *.md
+!README.md
 *.postman_collection.json
